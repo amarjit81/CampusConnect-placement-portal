@@ -4,6 +4,10 @@ CampusConnect is a placement-management application for students and Training
 and Placement administrators. It has a React/Vite frontend and an
 Express/MongoDB backend.
 
+[Live demo](https://campusconnect-frontend-chi.vercel.app) · [API](#api) · [Run locally](#run-locally)
+
+![CampusConnect landing page](docs/images/landing.jpg)
+
 ## Current features
 
 ### Student workspace
